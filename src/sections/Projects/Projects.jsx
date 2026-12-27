@@ -9,6 +9,8 @@ import projectImage5 from "../../assets/5.png";
 import projectImage10 from "../../assets/10.jpg";
 import projectImage11 from "../../assets/11.png";
 import projectImage12 from "../../assets/12.png";
+import projectImage13 from "../../assets/13.jpg";
+
 
 // LƯU Ý: Đã xóa các dòng import video tĩnh để tránh lỗi "Module not found" khi build trên Vercel.
 
@@ -19,7 +21,7 @@ function Projects() {
 
   const categories = [
     "ALL",
-    "WEB",
+    "WEB/APP",
     "UI/UX",
     "GAME",
     "3D",
@@ -49,23 +51,21 @@ function Projects() {
   const projects = [
     {
       id: 1,
-      title: "Vegefoods",
-      category: "WEB",
-      type: "Web Development",
-      image: projectImage,
+      title: "App_Quản lí cửa hàng Hoa",
+      category: "WEB/APP",
+      type: "App",
+      image: projectImage13,
       description:
-        "Website bán thực phẩm được xây dựng với giao diện trực quan, responsive và thân thiện với người dùng.",
+        "App quản lí cửa hàng Hoa được xây dựng với giao diện trực quan, responsive và thân thiện với người dùng.",
       skills: [
-        "Phụ trách: Frontend",
+        "Phụ trách: Code & UI/UX",
         "Figma",
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "Bootstrap 5",
+        "C#.Net",
       ],
-      github: "https://github.com/huongxinhgainhat/oragnic_market",
-      demo: "#",
+      github: "#",
+      demo: "https://drive.google.com/file/d/12f9IEHvoOeyVbC8aSW0hABW4idrgnvIG/view?usp=sharing",
     },
+    
 
     {
       id: 2,
@@ -89,6 +89,26 @@ function Projects() {
 
     {
       id: 3,
+      title: "Vegefoods",
+      category: "WEB/APP",
+      type: "Web Development",
+      image: projectImage,
+      description:
+        "Website bán thực phẩm được xây dựng với giao diện trực quan, responsive và thân thiện với người dùng.",
+      skills: [
+        "Phụ trách: Frontend",
+        "Figma",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Bootstrap 5",
+      ],
+      github: "https://github.com/huongxinhgainhat/oragnic_market",
+      demo: "#",
+    },
+
+    {
+      id: 4,
       title: "3D Xây dụng môi trường đồng quê",
       category: "3D",
       type: "3D Modeling",
@@ -108,7 +128,7 @@ function Projects() {
     },
 
     {
-      id: 4,
+      id: 5,
       title: "Vị Bánh Việt - Mobile",
       category: "GAME",
       type: "Game Development",
@@ -127,7 +147,7 @@ function Projects() {
     },
 
     {
-      id: 5,
+      id: 6,
       title: "VR_Bảo tàng tranh đông hồ",
       category: "3D",
       type: "3D Modeling_Game Development",
@@ -146,7 +166,7 @@ function Projects() {
     },
 
       {
-      id: 6,
+      id: 7,
       title: "TVC _ Quảng cáo sản phẩm",
       category: "MULTIMEDIA",
       type: "Multimedia",
@@ -166,7 +186,7 @@ function Projects() {
     
 
     {
-      id: 7,
+      id: 8,
       title: "Thiết kế Poster",
       category: "MULTIMEDIA",
       type: "Multimedia",
@@ -184,7 +204,7 @@ function Projects() {
 
 
     {
-      id: 8,
+      id: 9,
       title: "Parkour Escape",
       category: "3D",
       type: "3D Modeling",
