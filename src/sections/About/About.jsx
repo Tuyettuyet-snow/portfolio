@@ -62,8 +62,8 @@ function About() {
 
               <div className="about-intro">
                 <p>
-                  Tôi là sinh viên ngành Công nghệ Đa phương tiện, có kỹ năng
-                  về Frontend, Backend, UI/UX và 3D/Game Art. Tôi yêu thích kết hợp 
+                  Mình là sinh viên ngành Công nghệ Đa phương tiện, quan tâm đến Vibe coding có kỹ năng
+                  về Frontend, Backend,Tester cơ bản , UI/UX và 3D/Game Art, Adobe Premiere & After Effects. Mình yêu thích kết hợp 
                   lập trình, thiết kế và sáng tạo để xây dựng những sản phẩm kỹ thuật số 
                   trực quan, tương tác và có trải nghiệm tốt.
                 </p>
