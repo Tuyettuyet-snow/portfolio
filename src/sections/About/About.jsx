@@ -8,10 +8,10 @@ import galleryImg3 from "../../assets/8.jpg";
 
 function About() {
   const skills = [
-    { icon: "bi-code-slash", title: "Frontend", description: "HTML, CSS, JavaScript, React, Bootstrap 5" },
-    { icon: "bi-server", title: "Backend", description: "Node.js, Express, REST API, Database" },
-    { icon: "bi-vector-pen", title: "UI / UX", description: "Figma, Wireframe, Prototype, Responsive Design" },
-    { icon: "bi-box", title: "3D & Multimedia", description: "Blender, Animation, Video Editing" },
+    { icon: "bi-code-slash", title: "Software Development & QA", description: "Vibe Coding, Web & App Development, Frontend, Backend, API, Database và Software Testing." },
+    { icon: "bi-server", title: "UI/UX & Graphic Design", description: "Figma, UI Design, UX Design, Wireframe, Prototype, Canva, Graphic Design" },
+    { icon: "bi-vector-pen", title: "Game Development & 3D Art", description: "Unity, Blender, 3D Modeling, Game UI, Gameplay Programming, Animation, Texturing, Lighting, Cascadeur" },
+    { icon: "bi-box", title: "Multimedia Production", description: "Adobe Premiere Pro, After Effects, Motion Graphics 2D, Video Editing, Sound Design, Kịch bản, Visual Content." },
   ];
 
   const galleryImages = [
@@ -62,10 +62,12 @@ function About() {
 
               <div className="about-intro">
                 <p>
-                  Mình là sinh viên ngành Công nghệ Đa phương tiện, quan tâm đến Vibe coding có kỹ năng
-                  về Frontend, Backend,Tester cơ bản , UI/UX và 3D/Game Art, Adobe Premiere & After Effects. Mình yêu thích kết hợp 
-                  lập trình, thiết kế và sáng tạo để xây dựng những sản phẩm kỹ thuật số 
-                  trực quan, tương tác và có trải nghiệm tốt.
+                  <br />Mình là sinh viên ngành Công nghệ Đa phương tiện, có định hướng phát triển trong nhiều lĩnh vực như 
+                  Lập trình và Phát triển Web, UI/UX Design, Software Testing/QA, Đồ họa, Game Art và Sản xuất nội dung số.< br />
+                  Mình yêu thích khám phá sự giao thoa giữa công nghệ và sáng tạo, từ lên ý tưởng, phân tích, tổ chức
+                  và triển khai dự án đến lập trình, thiết kế giao diện, kiểm thử phần mềm và sản xuất video.< br /> 
+                  Với tinh thần ham học hỏi, tư duy linh hoạt và khả năng thích nghi với công nghệ mới, 
+                  mình mong muốn tạo ra những sản phẩm kỹ thuật số có tính ứng dụng, sáng tạo, thẩm mỹ và trải nghiệm tốt.
                 </p>
               </div>
 
