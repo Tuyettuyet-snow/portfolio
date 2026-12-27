@@ -283,9 +283,9 @@ function Projects() {
 
         {/* HEADER */}
         <div className="projects-heading">
-          <span className="projects-number">02</span>
-          <h2>My Projects</h2>
-          <p>
+          <span className="eyebrow">04 · Projects</span>
+          <h2 className="section-title">My Projects</h2>
+          <p className="section-desc">
             Một số dự án tôi đã thực hiện cùng nhóm trong quá trình học tập,
             nghiên cứu và phát triển kỹ năng.
           </p>

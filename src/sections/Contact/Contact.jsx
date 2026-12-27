@@ -87,9 +87,9 @@ function Contact() {
       <div className="container">
         {/* HEADER */}
         <div className="contact-heading">
-          <span className="contact-number">04</span>
-          <h2>Contact Me.</h2>
-          <p>
+          <span className="eyebrow">05 · Contact</span>
+          <h2 className="section-title">Contact Me</h2>
+          <p className="section-desc">
             Bạn có dự án, ý tưởng hoặc muốn trao đổi? Hãy liên hệ với tôi.
           </p>
         </div>

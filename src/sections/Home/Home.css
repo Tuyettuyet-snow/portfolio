@@ -179,3 +179,45 @@
     transform: translateX(0); /* Reset lại trên mobile để tránh vỡ giao diện */
   }
 }
+/* Giữ nguyên giao diện Home cũ, không ăn theo style chung mới trong index.css */
+#home {
+  min-height: auto;
+  padding: 96px 0 40px;
+  font-family: var(--bs-body-font-family);
+  background:
+    radial-gradient(circle at 8% 12%, rgba(255, 234, 167, 0.45), transparent 40%),
+    radial-gradient(circle at 92% 25%, rgba(233, 184, 255, 0.4), transparent 45%),
+    linear-gradient(180deg, var(--bg) 0%, var(--bg-soft) 100%);
+}
+
+#home .container {
+  max-width: 1400px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* Màu Home đồng bộ với các mục khác */
+#home .portfolio-title {
+  width: fit-content;
+  background: var(--gradient-strong);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: none;
+}
+#home .home-role,
+#home .home-major { color: var(--ink); }
+#home .home-description { color: var(--muted); }
+#home .btn-project { background: var(--ink); color: #fff; }
+#home .btn-cv { border-color: var(--ink); color: var(--ink); }
+#home .btn-cv:hover { background: var(--ink); color: #fff; }
+
+@media (max-width: 991.98px) {
+  #home .portfolio-title { margin-left: auto; margin-right: auto; }
+}
+
+/* Máy tính: chữ không bị hình che, hình không tràn ra ngoài mép phải */
+@media (min-width: 992px) {
+  #home .portfolio-title { font-size: clamp(60px, 8vw, 130px); }
+  #home .home-image { max-height: calc(100vh - 140px); transform: none; }
+}

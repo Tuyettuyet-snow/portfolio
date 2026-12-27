@@ -41,7 +41,7 @@ function About() {
         
         {/* ================= PHẦN 1: PROFILE CHÍNH ================= */}
         <div className="row about-wrapper align-items-center">
-          <div className="col-lg-5 col-md-5">
+          <div className="col-lg-5 col-12">
             <div className="about-left">
               <div className="about-image-frame">
                 <div className="about-image-wrapper">
@@ -51,18 +51,15 @@ function About() {
             </div>
           </div>
 
-          <div className="col-lg-7 col-md-7">
+          <div className="col-lg-7 col-12">
             <div className="about-right">
-              <div className="about-title">
-                <span className="section-number">01</span>
-                <h2>About Me</h2>
-              </div>
+              <span className="eyebrow">01 · About me</span>
 
               <h1 className="about-name">Lê Thị Tuyết</h1>
 
               <div className="about-intro">
                 <p>
-                  <br />Mình là sinh viên ngành Công nghệ Đa phương tiện, có định hướng phát triển trong nhiều lĩnh vực như 
+                  Mình là sinh viên ngành Công nghệ Đa phương tiện, có định hướng phát triển trong nhiều lĩnh vực như 
                   Lập trình và Phát triển Web, UI/UX Design, Software Testing/QA, Đồ họa, Game Art và Sản xuất nội dung số.< br />
                   Mình yêu thích khám phá sự giao thoa giữa công nghệ và sáng tạo, từ lên ý tưởng, phân tích, tổ chức
                   và triển khai dự án đến lập trình, thiết kế giao diện, kiểm thử phần mềm và sản xuất video.< br /> 
@@ -70,6 +67,10 @@ function About() {
                   mình mong muốn tạo ra những sản phẩm kỹ thuật số có tính ứng dụng, sáng tạo, thẩm mỹ và trải nghiệm tốt.
                 </p>
               </div>
+
+            </div>
+          </div>
+        </div>
 
               <div className="about-skills">
                 {skills.map((skill) => (
@@ -84,16 +85,13 @@ function About() {
                   </div>
                 ))}
               </div>
-            </div>
-          </div>
-        </div>
 
         {/* ================= PHẦN 2: KHOẢNH KHẮC & ĐỜI SỐNG ================= */}
         <div className="extra-section-block">
           <div className="section-sub-header text-center">
-            <span className="section-number">02</span>
-            <h2>Khoảnh Khắc & Đời Sống</h2>
-            <p className="sub-desc">Một chút hình ảnh về góc làm việc và năng lượng mỗi ngày ✨</p>
+            <span className="eyebrow">02 · Moments</span>
+            <h2 className="section-title">Khoảnh Khắc & Đời Sống</h2>
+            <p className="section-desc">Một chút hình ảnh về góc làm việc và năng lượng mỗi ngày ✨</p>
           </div>
 
           <div className="row g-4">
@@ -113,9 +111,9 @@ function About() {
         {/* ================= PHẦN 3: HOẠT ĐỘNG CÂU LẠC BỘ ================= */}
         <div className="extra-section-block">
           <div className="section-sub-header text-center">
-            <span className="section-number">03</span>
-            <h2>Hoạt Động Câu Lạc Bộ</h2>
-            <p className="sub-desc">Nơi rèn luyện kỹ năng mềm, tinh thần đồng đội và trải nghiệm thực tế</p>
+            <span className="eyebrow">03 · Clubs</span>
+            <h2 className="section-title">Hoạt Động Câu Lạc Bộ</h2>
+            <p className="section-desc">Nơi rèn luyện kỹ năng mềm, tinh thần đồng đội và trải nghiệm thực tế</p>
           </div>
 
           <div className="row g-4">

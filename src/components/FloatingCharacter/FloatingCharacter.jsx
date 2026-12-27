@@ -67,6 +67,7 @@ export default function FloatingCharacter() {
 
   return (
     <div
+      className="floating-character"
       style={{
         position: 'fixed',
         left: `${charPos.x - currentSize / 2}px`,
