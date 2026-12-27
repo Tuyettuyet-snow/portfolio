@@ -1,5 +1,5 @@
 import "./About.css";
-import aboutImage from "../../assets/about.png"; 
+import aboutImage from "../../assets/anhprofile.jpg"; 
 
 // Import các ảnh tĩnh từ assets
 import galleryImg1 from "../../assets/6.jpg";
