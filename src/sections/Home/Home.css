@@ -221,3 +221,36 @@
   #home .portfolio-title { font-size: clamp(60px, 8vw, 130px); }
   #home .home-image { max-height: calc(100vh - 140px); transform: none; }
 }
+
+/* Menu chọn CV */
+.cv-menu { position: relative; z-index: 20; }
+#home button.btn-cv { cursor: pointer; }
+.cv-menu-list {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  width: 270px;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: var(--shadow-lg);
+  text-align: left;
+}
+.cv-menu-list button {
+  display: block;
+  width: 100%;
+  padding: 11px 14px;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+}
+.cv-menu-list button:hover { background: var(--bg-soft); }
+.cv-menu-list button:last-child { color: var(--accent); }
+@media (max-width: 991.98px) {
+  .cv-menu-list { left: auto; right: 0; }
+}

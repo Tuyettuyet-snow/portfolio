@@ -1,4 +1,5 @@
 import "./Home.css";
+import CvMenu from "./CvMenu";
 import homeImage from "../../assets/Sketch.png";
 
 function Home() {
@@ -41,14 +42,7 @@ function Home() {
                     Xem dự án
                   </a>
 
-                  {/*  Đã sửa đường dẫn file CV trong public/ */}
-                  <a
-                    href="/cv_Le_Thi_Tuyet.pdf"
-                    className="btn-cv"
-                    download
-                  >
-                    Tải CV
-                  </a>
+                  <CvMenu />
                 </div>
 
               </div>
