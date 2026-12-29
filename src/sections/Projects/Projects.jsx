@@ -49,26 +49,8 @@ function Projects() {
   ========================================= */
 
   const projects = [
-    {
+{
       id: 1,
-      title: "App_Quản lí cửa hàng Hoa",
-      category: "WEB/APP",
-      type: "App",
-      image: projectImage13,
-      description:
-        "App quản lí cửa hàng Hoa được xây dựng với giao diện trực quan, responsive và thân thiện với người dùng.",
-      skills: [
-        "Phụ trách: Code & UI/UX",
-        "Figma",
-        "C#.Net",
-      ],
-      github: "#",
-      demo: "",
-    },
-    
-
-    {
-      id: 2,
       title: "App nấu ăn thông minh",
       category: "UI/UX",
       type: "UI/UX Design",
@@ -88,26 +70,42 @@ function Projects() {
     },
 
     {
-      id: 3,
-      title: "Vegefoods",
+      id: 2,
+      title: "App_Quản lí cửa hàng Hoa",
       category: "WEB/APP",
-      type: "Web Development",
-      image: projectImage,
+      type: "App",
+      image: projectImage13,
       description:
-        "Website bán thực phẩm được xây dựng với giao diện trực quan, responsive và thân thiện với người dùng.",
+        "App quản lí cửa hàng Hoa được xây dựng với giao diện trực quan, responsive và thân thiện với người dùng.",
       skills: [
-        "Phụ trách: Frontend",
+        "Phụ trách: Code & UI/UX",
         "Figma",
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "Bootstrap 5",
+        "C#.Net",
       ],
-      github: "https://github.com/huongxinhgainhat/oragnic_market",
-      demo: "#",
+      github: "#",
+      demo: "https://drive.google.com/drive/folders/1z6g58P6aM1XQ3luTYeMXLt1N71hSIaj0?usp=sharing",
+    },
+    {
+      id: 3,
+      title: "Vị Bánh Việt - Mobile",
+      category: "GAME",
+      type: "Game Development",
+      image: projectImage3,
+      description:
+        "Dự án game kết hợp gameplay, thiết kế giao diện và trải nghiệm tương tác dành cho người chơi.",
+      skills: [
+        "Phụ trách: code gameplay, UI/UX",
+        "Unity Basic",
+        "Artitic Design",
+        "Game UI",
+        "Gameplay",
+      ],
+      github: "https://github.com/",
+      demo: "https://drive.google.com/drive/folders/1f-47xL8cb5p2qR2RJORn-KyMWzwO9Pjb?usp=sharing",
     },
 
-    {
+
+     {
       id: 4,
       title: "3D Xây dụng môi trường đồng quê",
       category: "3D",
@@ -126,24 +124,24 @@ function Projects() {
       // Thay link video online (Youtube/Drive) hoặc để "#" tại đây
       demo: "https://drive.google.com/drive/folders/1aqB_qDEsYa2XT8W1rUfnXgb4mcfOwX14?usp=sharing",
     },
-
     {
       id: 5,
-      title: "Vị Bánh Việt - Mobile",
-      category: "GAME",
-      type: "Game Development",
-      image: projectImage3,
+      title: "Vegefoods",
+      category: "WEB/APP",
+      type: "Web Development",
+      image: projectImage,
       description:
-        "Dự án game kết hợp gameplay, thiết kế giao diện và trải nghiệm tương tác dành cho người chơi.",
+        "Website bán thực phẩm được xây dựng với giao diện trực quan, responsive và thân thiện với người dùng.",
       skills: [
-        "Phụ trách: code gameplay, UI/UX",
-        "Unity Basic",
-        "Artitic Design",
-        "Game UI",
-        "Gameplay",
+        "Phụ trách: Frontend",
+        "Figma",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Bootstrap 5",
       ],
-      github: "https://github.com/",
-      demo: "https://drive.google.com/drive/folders/1f-47xL8cb5p2qR2RJORn-KyMWzwO9Pjb?usp=sharing",
+      github: "https://github.com/huongxinhgainhat/oragnic_market",
+      demo: "#",
     },
 
     {
