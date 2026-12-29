@@ -63,7 +63,7 @@ function Projects() {
         "C#.Net",
       ],
       github: "#",
-      demo: "https://drive.google.com/file/d/12f9IEHvoOeyVbC8aSW0hABW4idrgnvIG/view?usp=sharing",
+      demo: "",
     },
     
 
