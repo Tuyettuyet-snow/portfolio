@@ -63,7 +63,7 @@ export default function FloatingCharacter() {
   const hoverSize = 150;  
 
   const currentSize = isHovered ? hoverSize : normalSize;
-  const currentImage = isHovered ? '/icon2.png' : '/icon1.png';
+  const currentImage = isHovered ? '/icon1.png' : '/icon1.png';
 
   return (
     <div
